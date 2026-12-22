@@ -9,7 +9,7 @@ services:
       - key: DEBUG
         value: "false"
       - key: CORS_ORIGINS
-        value: "https://your-frontend.vercel.app,http://localhost:5173"
+        value: "https://ascii-studio-rouge.vercel.app,https://ascii-studio-vivek-8592.vercel.app,https://ascii-studio-git-main-vivek-8592.vercel.app,http://localhost:5173"
       - key: MAX_VIDEO_SIZE_MB
         value: "50"
       - key: MAX_VIDEO_DURATION_SECONDS
